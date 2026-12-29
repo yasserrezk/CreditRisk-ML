@@ -2,3 +2,13 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Data: downloaded from Kaggle, processed files are generated
+data/raw/*.csv
+data/processed/*.csv
+
+# Model artifacts are published in the GitHub release
+artifacts/*.joblib
+artifacts/*.pkl
+artifacts/models/
+artifacts/test_predictions.csv
